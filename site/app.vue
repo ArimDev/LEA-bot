@@ -25,10 +25,10 @@
 			</div>
 			<div class="rightMenu">
 				<li class="LSPD">
-					<RouterLink to="/lspd">LSPD</RouterLink>
+					<span class="disabled">LSPD</span>
 				</li>
-				<li class="SASP">
-					<RouterLink to="/sasp">SASP</RouterLink>
+				<li class="LSSD">
+					<RouterLink to="/lssd">LSSD</RouterLink>
 				</li>
 				<div class="loginSide">
 					<Login @alert="openPopBox" @popup="popup" />

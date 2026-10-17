@@ -51,9 +51,9 @@ export default async function run(bot, i) {
 
     if (
         i.member.roles.cache.has("xxx" /* MISSING ID */) //LSPD cadet
-        || i.member.roles.cache.has("1391525308628205662") //LSSD trainee
+        || i.member.roles.cache.has("1557478893202440271") //LSSD trainee
         || i.member.roles.cache.has("1510304641181814910") //SAHP trainee
-        || i.member.roles.cache.has("1557478893202440271") //SASP trainee
+        || i.member.roles.cache.has("xxx" /* MISSING ID */) //SASP trainee
     ) {
         const colleaguesInput = new TextInputBuilder()
             .setCustomId("kolega")

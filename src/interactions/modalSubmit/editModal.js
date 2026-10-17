@@ -64,7 +64,7 @@ export default async function run(bot, i) {
             else if (content.rank === "Police Officer I") oldRolesIDs = ["1510304641181814912"];
             else if (content.rank === "Cadet") oldRolesIDs = ["1510304641181814910"];
         }
-    } else if (i.guild.id === "1385604665252642897") { //LSSD
+    } else if (bot.LEA.g.LSSD.includes(i.guild.id)) { //LSSD
         content = JSON.parse(fs.readFileSync((path.resolve("./db/LSSD") + "/" + i.fields.getTextInputValue("id") + ".json"), "utf-8"));
         let folderExists = true;
         try { if (!(await i.guild.channels.fetch(content.folder))) folderExists = false; }
@@ -72,35 +72,37 @@ export default async function run(bot, i) {
         if (!folderExists) return i.reply({ content: "> 🛑 **Nebyla nalezena složka <@" + i.fields.getTextInputValue("id") + ">!**", ephemeral: true });
 
         if (newRank !== content.rank) {
-            if (newRank === "Sheriff") rolesIDs = ["1391525286021169185", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Undersheriff") rolesIDs = ["1391525287421804624", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Assistant Sheriff") rolesIDs = ["1391525289045266472", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Division Chief") rolesIDs = ["1391525291620307044", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Area Commander") rolesIDs = ["1391525292828524685", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Captain") rolesIDs = ["1391525295432929341", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Lieutenant") rolesIDs = ["1391525296385163334", "1391525298461347971"], tagID = "1417958911549505579";
-            else if (newRank === "Sergeant") rolesIDs = ["1391525302638874794", "1391525303733452860"], tagID = "1417958995670470707";
-            else if (newRank === "Deputy Senior") rolesIDs = ["1409231271774650510"], tagID = "1417959092764541039";
-            else if (newRank === "Deputy III") rolesIDs = ["1391525305134354634"], tagID = "1417959251208573039";
-            else if (newRank === "Deputy II") rolesIDs = ["1391525306505887956"], tagID = "1417959324763951325";
-            else if (newRank === "Deputy I") rolesIDs = ["1391525307550404799"], tagID = "1417959369714303026";
-            else if (newRank === "Deputy Trainee") rolesIDs = ["1391525308628205662"], tagID = "1417959411946754069";
+            if (newRank === "Sheriff") rolesIDs = ["1557478893290655812", "1557478893248843923", "1557478893290655806"];
+            else if (newRank === "Undersheriff") rolesIDs = ["1557478893290655810", "1557478893248843923", "1557478893290655806"];
+            else if (newRank === "Assistant Sheriff") rolesIDs = ["1557478893290655809", "1557478893248843923", "1557478893290655806"];
+            else if (newRank === "Division Chief") rolesIDs = ["1557478893290655808", "1557478893248843923", "1557478893290655806"];
+            else if (newRank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893248843923", "1557478893290655806"];
+            else if (newRank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843923", "1557478893248843924"];
+            else if (newRank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843923", "1557478893248843924"];
+            else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"];
+            else if (newRank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"];
+            else if (newRank === "Deputy III+1") rolesIDs = ["1557478893248843919"];
+            else if (newRank === "Deputy III") rolesIDs = ["1557478893248843918"];
+            else if (newRank === "Deputy II") rolesIDs = ["1557478893248843917"];
+            else if (newRank === "Deputy I") rolesIDs = ["1557478893202440272"];
+            else if (newRank === "Deputy Trainee") rolesIDs = ["1557478893202440271"];
             else rolesIDs = false, tagID = false;
             if (!rolesIDs) return i.reply({ content: `> 🛑 **Neznámá hodnost... (\`${newRank}\`)**`, ephemeral: true });
 
-            if (content.rank === "Sheriff") rolesIDs = ["1391525286021169185", "1391525298461347971"];
-            else if (content.rank === "Undersheriff") rolesIDs = ["1391525287421804624", "1391525298461347971"];
-            else if (content.rank === "Assistant Sheriff") rolesIDs = ["1391525289045266472", "1391525298461347971"];
-            else if (content.rank === "Division Chief") rolesIDs = ["1391525291620307044", "1391525298461347971"];
-            else if (content.rank === "Area Commander") rolesIDs = ["1391525292828524685", "1391525298461347971"];
-            else if (content.rank === "Captain") rolesIDs = ["1391525295432929341", "1391525298461347971"];
-            else if (content.rank === "Lieutenant") rolesIDs = ["1391525296385163334", "1391525298461347971"];
-            else if (content.rank === "Sergeant") rolesIDs = ["1391525302638874794", "1391525303733452860"];
-            else if (content.rank === "Deputy Senior") rolesIDs = ["1409231271774650510"];
-            else if (content.rank === "Deputy III") rolesIDs = ["1391525305134354634"];
-            else if (content.rank === "Deputy II") rolesIDs = ["1391525306505887956"];
-            else if (content.rank === "Deputy I") rolesIDs = ["1391525307550404799"];
-            else if (content.rank === "Deputy Trainee") rolesIDs = ["1391525308628205662"];
+            if (content.rank === "Sheriff") oldRolesIDs = ["1557478893290655812", "1557478893248843923", "1557478893290655806"];
+            else if (content.rank === "Undersheriff") oldRolesIDs = ["1557478893290655810", "1557478893248843923", "1557478893290655806"];
+            else if (content.rank === "Assistant Sheriff") oldRolesIDs = ["1557478893290655809", "1557478893248843923", "1557478893290655806"];
+            else if (content.rank === "Division Chief") oldRolesIDs = ["1557478893290655808", "1557478893248843923", "1557478893290655806"];
+            else if (content.rank === "Area Commander") oldRolesIDs = ["1557478893290655807", "1557478893248843923", "1557478893290655806"];
+            else if (content.rank === "Captain") oldRolesIDs = ["1557478893248843926", "1557478893248843923", "1557478893248843924"];
+            else if (content.rank === "Lieutenant") oldRolesIDs = ["1557478893248843925", "1557478893248843923", "1557478893248843924"];
+            else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"];
+            else if (content.rank === "Sergeant") oldRolesIDs = ["1557478893248843921", "1557478893248843920"];
+            else if (content.rank === "Deputy III+1") oldRolesIDs = ["1557478893248843919"];
+            else if (content.rank === "Deputy III") oldRolesIDs = ["1557478893248843918"];
+            else if (content.rank === "Deputy II") oldRolesIDs = ["1557478893248843917"];
+            else if (content.rank === "Deputy I") oldRolesIDs = ["1557478893202440272"];
+            else if (content.rank === "Deputy Trainee") oldRolesIDs = ["1557478893202440271"];
         }
     } else if (i.guild.id === "xxx" /* MISSING ID */) { //SAHP
         content = JSON.parse(fs.readFileSync((path.resolve("./db/SAHP") + "/" + i.fields.getTextInputValue("id") + ".json"), "utf-8"));
@@ -182,8 +184,8 @@ export default async function run(bot, i) {
             else if (content.rank === "Private First Class") oldRolesIDs = ["1342063021912100925"], tagID = false;
             else if (content.rank === "Private") oldRolesIDs = ["1342063021857443899"], tagID = false;
         }
-    } else if (bot.LEA.g.SASP.includes(i.guild.id)) { //SASP
-        content = JSON.parse(fs.readFileSync((path.resolve("./db/SASP") + "/" + i.fields.getTextInputValue("id") + ".json"), "utf-8"));
+    } else if (i.guild.id === "xxx" /* MISSING ID */) { //SASP
+        content = JSON.parse(fs.readFileSync((path.resolve("./db/LSSD") + "/" + i.fields.getTextInputValue("id") + ".json"), "utf-8"));
         let folderExists = true;
         try { if (!(await i.guild.channels.fetch(content.folder))) folderExists = false; }
         catch { folderExists = false; }

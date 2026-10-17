@@ -21,17 +21,19 @@ const router = createRouter({
 		{
 			path: "/", name: "Domů", component: viewsHome
 		},
+		/*
 		{
 			path: "/lspd", name: "LSPD", component: viewsLSPD, meta: {
 				title: "LSPD", image: badgeLSPD, color: "#ffc935"
 			},
 		},
-		/*
+		*/
 		{
 			path: "/lssd", name: "LSSD", component: viewsLSSD, meta: {
 				title: "LSSD", image: badgeLSSD, color: "#bd8131"
 			},
 		},
+		/*
 		{
 			path: "/sahp", name: "SAHP", component: viewsSAHP, meta: {
 				title: "SAHP", image: badgeSAHP, color: "#294a73"
@@ -42,12 +44,12 @@ const router = createRouter({
 				title: "SAND", image: badgeSAND, color: "#294a73"
 			},
 		},
-		*/
 		{
 			path: "/sasp", name: "SASP", component: viewsSASP, meta: {
 				title: "SASP", image: badgeSASP, color: "#b9b9b9"
 			}
 		},
+		*/
 		{
 			path: "/blacklist", name: "Blacklist", component: viewsBlacklist, meta: {
 				title: "Blacklist"

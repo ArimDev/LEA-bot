@@ -172,19 +172,10 @@ export default async function api(bot, app) {
             }
 
             if (dep === "LSSD" && worker.m) {
-                worker.roles.warn = worker.m.roles.cache.has("1385604665290526721");
-                worker.roles.suspend = worker.m.roles.cache.has("1385604665252642905");
-                if (worker.m.roles.cache.has("1391525318711316621")) worker.div.push("CID");
-                if (worker.m.roles.cache.has("1391525322742038651")) worker.div.push("SRT");
-                if (worker.m.roles.cache.has("1391525330107498597")) worker.div.push("ST");
-                if (worker.m.roles.cache.has("1391525334372847686")) worker.div.push("FTO");
-                if (worker.m.roles.cache.has("1391525346595311779")) worker.div.push("TEU");
-                if (worker.m.roles.cache.has("1391525349199843452")) worker.div.push("MBU");
-                if (worker.m.roles.cache.has("1391525351829803198")) worker.div.push("ASD");
+                worker.roles.warn = worker.m.roles.cache.has(bot.LEA.r.LSSD.warn);
+                worker.roles.suspend = worker.m.roles.cache.has(bot.LEA.r.LSSD.suspend);
 
-                if ( //ACCESS TO THE TABLES - Discord roles
-                    worker.m.roles.cache.has("1391525298461347971") //Leadership
-                ) leadership = true;
+                if (worker.m.roles.cache.has("1557478893248843923")) leadership = true;
                 if (
                     !leadership
                     && !worker.roles.omluvenka
@@ -326,18 +317,18 @@ export default async function api(bot, app) {
         }
 
         const roles = {
-            LSSD: "xxx" /* MISSING ID */,
+            LSSD: "1557478893248843923",
             LSPD: "1510304641194266860",
             SAHP: "xxx" /* MISSING ID */,
             SAND: "xxx" /* MISSING ID */,
-            SASP: "1557478893248843923",
+            SASP: "xxx",
         };
         const govRoles = {
-            LSSD: "xxx" /* MISSING ID */,
+            LSSD: "1557478893202440266",
             LSPD: "1510304641181814907",
             SAHP: "xxx" /* MISSING ID */,
             SAND: "xxx" /* MISSING ID */,
-            SASP: "1557478893202440266",
+            SASP: "xxx",
         };
 
         const first = await fetch(`https://discord.com/api/users/@me/guilds/${bot.LEA.g[dep][0]}/member`, {

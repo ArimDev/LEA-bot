@@ -110,11 +110,11 @@ export default async function run(bot, i) {
                         if (bot.LEA.g.LSPD.includes(i.guild.id)) {
                             if (m.roles.cache.has("1510304641194266860")) apologized = true; //Leadership
                         } else if (bot.LEA.g.LSSD.includes(i.guild.id)) {
-                            if (m.roles.cache.has("1391525298461347971")) apologized = true; //Leadership
+                            if (m.roles.cache.has("1557478893248843923")) apologized = true; //Leadership
                         } else if (bot.LEA.g.SAHP.includes(i.guild.id)) {
                             if (m.roles.cache.has("xxx" /* MISSING ID */)) apologized = true; //Leadership
                         } else if (bot.LEA.g.SASP.includes(i.guild.id)) {
-                            if (m.roles.cache.has("1557478893248843923")) apologized = true; //Leadership
+                            if (m.roles.cache.has("xxx" /* MISSING ID */)) apologized = true; //Leadership
                         }
                         if (ignored.includes(worker.badge.toString())) apologized = true;
 

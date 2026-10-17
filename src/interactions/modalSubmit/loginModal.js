@@ -132,8 +132,8 @@ export default async function run(bot, i) {
             .setColor(getServer(i.guild.id).color)
             .setFooter({ text: `LEA-Bot v${bot.version} 🏳️`, iconURL: bot.user.avatarURL() });
         await post.send({ content: `<@${member.id}>`, embeds: [slozkaEmbed] });
-    } else if (i.guild.id === "1385604665252642897") { //LSSD
-        folders = await i.guild.channels.fetch("1417958785732972765");
+    } else if (bot.LEA.g.LSSD.includes(i.guild.id)) { //LSSD
+        folders = await i.guild.channels.fetch("1559284426276348077");
 
         let rolesIDs, tagID;
         if (rank === "Sheriff") rolesIDs = ["1391525286021169185"], tagID = "1417958911549505579";
@@ -192,13 +192,6 @@ export default async function run(bot, i) {
 
         try { await member.setNickname(`[${radio}] ${name}`); } catch { gotNick = false; }
         try { await member.roles.add(rolesIDs); } catch { gotRole = false; }
-        if (i.guild.id === "1385604665252642897" && rank === "Deputy Trainee") //Odebrat roli Akademika pro LSSD
-            try {
-                await member.roles.remove([
-                    "1391900098237169844", //Akademik
-                ]);
-            } catch { gotRole = false; }
-
         const slozkaEmbed = new EmbedBuilder()
             .setTitle("Vítejte ve Vaší složce!")
             .setDescription(
@@ -206,7 +199,7 @@ export default async function run(bot, i) {
                 + "\n\n**Zde si povinně zapisujete časy služeb a případné omluvenky.**"
                 + "\n\nZápis probíhá pomocí bota **LEA-Bot**."
                 + "\n**Službu si zapisujete pomocí </duty:1170376396678377595> a omluvenku přes </omluvenka:1170382276492800131>.**"
-                + `\n\nV případě problémů, použijte <#1391525429608841318> nebo kontaktujte <@${bot.LEA.o}>.`
+                + `\n\nV případě problémů, použijte <#1557478897791148125> nebo kontaktujte <@${bot.LEA.o}>.`
             )
             .setThumbnail(bot.LEA.i.LSSD)
             .setColor(getServer(i.guild.id).color)
@@ -370,7 +363,7 @@ export default async function run(bot, i) {
             .setColor(getServer(i.guild.id).color)
             .setFooter({ text: `LEA-Bot v${bot.version} 🏳️`, iconURL: bot.user.avatarURL() });
         await post.send({ content: `<@${member.id}>`, embeds: [slozkaEmbed] });
-    } else if (bot.LEA.g.SASP.includes(i.guild.id)) { //SASP
+    } else if (i.guild.id === "xxx" /* MISSING ID */) { //SASP
         folders = await i.guild.channels.fetch("1559284426276348077");
 
         let rolesIDs;

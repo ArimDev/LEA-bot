@@ -63,10 +63,10 @@ bot.LEA = {
     },
     g: {
         LSPD: ["1510304641135673384"],
-        LSSD: [""],
+        LSSD: ["1557478892774625282"],
         SAHP: [],
         SAND: [""],
-        SASP: ["1557478892774625282"],
+        SASP: [],
     },
     i: {
         LEAbot: "https://i.imgur.com/EnZErOi.png",
@@ -86,10 +86,10 @@ bot.LEA = {
             suspend: "1510304641135673388",
         },
         LSSD: {
-            strike1: "",
-            strike2: "",
-            warn: "",
-            suspend: "",
+            strike1: "1557478892774625285",
+            strike2: "1557478892774625286",
+            warn: "1557478892774625287",
+            suspend: "1557478892774625288",
         },
         SAHP: {
             strike1: "",
@@ -116,8 +116,8 @@ bot.LEA = {
             suspends: "1546553171055349880",
         },
         LSSD: {
-            warns: "",
-            suspends: "",
+            warns: "1557478895882731610",
+            suspends: "1557478895421489309",
         },
         SAHP: {
             warns: "",
@@ -128,8 +128,8 @@ bot.LEA = {
             suspends: "",
         },
         SASP: {
-            warns: "1557478895882731610",
-            suspends: "1557478895421489309",
+            warns: "",
+            suspends: "",
         },
     },
 };
