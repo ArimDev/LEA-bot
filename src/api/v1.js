@@ -182,20 +182,11 @@ export default async function api(bot, app) {
                     && (Math.round((worker.hours + Number.EPSILON) * 100) / 100) === 0
                 ) hours0 = true;
             } else if (dep === "LSPD" && worker.m) {
-                worker.roles.warn = worker.m.roles.cache.has("1510304641135673387");
-                worker.roles.suspend = worker.m.roles.cache.has("1510304641135673388");
-                if (worker.m.roles.cache.has("1510304641173422108")) worker.div.push("METRO");
-                if (worker.m.roles.cache.has("1510304641173422105")) worker.div.push("SWAT");
-                if (worker.m.roles.cache.has("1510304641173422102")) worker.div.push("ST");
-                if (worker.m.roles.cache.has("1510304641160712269")) worker.div.push("GND");
-                if (worker.m.roles.cache.has("1510304641160712265")) worker.div.push("DB");
-                if (worker.m.roles.cache.has("1510304641160712262")) worker.div.push("ASD");
-                if (worker.m.roles.cache.has("1510304641148260390")) worker.div.push("TD");
-                if (worker.m.roles.cache.has("1510304641148260384")) worker.div.push("IAD");
-                if (worker.m.roles.cache.has("1510304641135673392")) worker.div.push("ATD");
+                worker.roles.warn = worker.m.roles.cache.has(bot.LEA.r.LSPD.warn);
+                worker.roles.suspend = worker.m.roles.cache.has(bot.LEA.r.LSPD.warn);
 
                 //ACCESS TO THE TABLES - Discord role
-                if (worker.m.roles.cache.has("1510304641194266860")) leadership = true;
+                if (worker.m.roles.cache.has("1561354022986842176")) leadership = true;
                 if (
                     !leadership
                     && !worker.roles.omluvenka
@@ -318,14 +309,14 @@ export default async function api(bot, app) {
 
         const roles = {
             LSSD: "1557478893248843923",
-            LSPD: "1510304641194266860",
+            LSPD: "1561354022986842176",
             SAHP: "xxx" /* MISSING ID */,
             SAND: "xxx" /* MISSING ID */,
             SASP: "xxx",
         };
         const govRoles = {
             LSSD: "1557478893202440266",
-            LSPD: "1510304641181814907",
+            LSPD: "1561354022781325392",
             SAHP: "xxx" /* MISSING ID */,
             SAND: "xxx" /* MISSING ID */,
             SASP: "xxx",

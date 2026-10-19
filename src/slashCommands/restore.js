@@ -52,8 +52,8 @@ export default async function run(bot, i) {
         if (server === "LSPD") {
             if (rank === "Chief of Police") roleID = "1510304641202782381", tagID = false;
             else if (rank === "Assistant Chief of Police") roleID = "1510304641202782380", tagID = false;
-            else if (rank === "Deputy Chief of Police") roleID = "1510304641194266866", tagID = false;
-            else if (rank === "Commander") roleID = "1510304641194266865", tagID = false;
+            else if (rank === "Deputy Chief of Police") roleID = "1561354023032987739", tagID = false;
+            else if (rank === "Commander") roleID = "1561354023032987738", tagID = false;
             else if (rank === "Captain") roleID = "1510304641194266863", tagID = false;
             else if (rank === "Lieutenant") roleID = "1510304641194266862", tagID = false;
             else if (rank === "Sergeant II") roleID = "1535022074681360477", tagID = false;

@@ -4,7 +4,7 @@
         "slots": 1,
         "firstBadge": 2001,
         "firstCallsign": "County-1",
-        "title": "High Command Staff",
+        "title": "HIGH COMMAND STAFF",
         "roles": ["1557478893290655812", "1557478893248843923", "1557478893290655806"],
         "tag": false
     },
@@ -49,7 +49,7 @@
         "slots": 3,
         "firstBadge": 2006,
         "firstCallsign": "King-1",
-        "title": "Command Staff",
+        "title": "COMMAND STAFF",
         "roles": ["1557478893248843926", "1557478893248843923", "1557478893248843924"],
         "tag": false
     },
@@ -67,7 +67,7 @@
         "slots": 3,
         "firstBadge": 2013,
         "firstCallsign": "Mike-1",
-        "title": "Supervisory Staff",
+        "title": "SUPERVISOR STAFF",
         "roles": ["1557478893248843922", "1557478893248843920"],
         "tag": false
     },
@@ -121,7 +121,7 @@
         "slots": 30,
         "firstBadge": 2201,
         "firstCallsign": "Green-1",
-        "title": "Trainees",
+        "title": "Deputy Trainee",
         "roles": ["1557478893202440271"],
         "tag": false
     }

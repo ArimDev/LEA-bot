@@ -30,8 +30,8 @@ export async function dcLog(bot, guildID, member, options = {}) {
         let files = [];
         if (!!file) files = [file];
 
-        guild = await bot.guilds.fetch("1510304641135673384");
-        channel = await guild.channels.fetch("1550221466577014815");
+        guild = await bot.guilds.fetch("1561354022705700884");
+        channel = await guild.channels.fetch("1561810472532189235");
         const logEmbed = new EmbedBuilder()
             .setAuthor({ name: member.displayName, iconURL: member.displayAvatarURL() })
             .setTitle(title)
@@ -99,8 +99,8 @@ export async function simpleLog(bot, guildID, options) {
 
     let guild, channel;
     if (gotServer.id === 1) {
-        guild = await bot.guilds.fetch("1510304641135673384");
-        channel = await guild.channels.fetch("1550224135278301224");
+        guild = await bot.guilds.fetch("1561354022705700884");
+        channel = await guild.channels.fetch("1561824733396209704");
     } else if (gotServer.id === 2) {
         guild = await bot.guilds.fetch("1557478892774625282");
         channel = await guild.channels.fetch("1559298629070757929");

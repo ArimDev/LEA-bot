@@ -55,28 +55,26 @@ export default async function run(bot, i) {
 
     let post = false, gotNick = true, gotRole = true, folders;
     const today = new Date();
-    if (i.guild.id === "1510304641135673384") { //LSPD
-        folders = await i.guild.channels.fetch("1549487769838157834");
+    if (i.guild.id === "1561354022705700884") { //LSPD
+        folders = await i.guild.channels.fetch("1561809048670703727");
 
         let rolesIDs, tagID;
-        if (rank === "Chief of Police") rolesIDs = ["1510304641202782381", "1510304641194266860"], tagID = false;
-        else if (rank === "Assistant Chief of Police") rolesIDs = ["1510304641202782380", "1510304641194266860"], tagID = false;
-        else if (rank === "Deputy Chief of Police") rolesIDs = ["1510304641194266866", "1510304641194266860"], tagID = false;
-        else if (rank === "Commander") rolesIDs = ["1510304641194266865", "1510304641194266860"], tagID = false;
-        else if (rank === "Captain") rolesIDs = ["1510304641194266863", "1510304641194266860"], tagID = false;
-        else if (rank === "Lieutenant") rolesIDs = ["1510304641194266862", "1510304641194266860"], tagID = false;
-        else if (rank === "Sergeant II") rolesIDs = ["1535022074681360477", "1510304641194266857"], tagID = false;
-        else if (rank === "Sergeant") rolesIDs = ["1510304641194266858", "1510304641194266857"], tagID = false;
-        else if (rank === "Police Officer III+I") rolesIDs = ["1517180950793158859"], tagID = false;
-        else if (rank === "Police Officer III") rolesIDs = ["1510304641181814914"], tagID = false;
-        else if (rank === "Police Officer II") rolesIDs = ["1510304641181814913"], tagID = false;
-        else if (rank === "Police Officer I") rolesIDs = ["1510304641181814912"], tagID = false;
-        else if (rank === "Cadet") rolesIDs = ["1510304641181814910"], tagID = false;
+        if (rank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176"], tagID = false;
+        else if (rank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176"], tagID = false;
+        else if (rank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176"], tagID = false;
+        else if (rank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176"], tagID = false;
+        else if (rank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176"], tagID = false;
+        else if (rank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176"], tagID = false;
+        else if (rank === "Sergeant II") rolesIDs = ["1561463791709847653", "1561354022986842174"], tagID = false;
+        else if (rank === "Sergeant") rolesIDs = ["1561354022986842175", "1561354022986842174"], tagID = false;
+        else if (rank === "Police Officer III+1") rolesIDs = ["1561354022911475862"], tagID = false;
+        else if (rank === "Police Officer III") rolesIDs = ["1561354022911475861"], tagID = false;
+        else if (rank === "Police Officer II") rolesIDs = ["1561354022911475860"], tagID = false;
+        else if (rank === "Police Officer I") rolesIDs = ["1561354022911475859"], tagID = false;
+        else if (rank === "Cadet") rolesIDs = ["1561354022911475858"], tagID = false;
         else rolesIDs = false, tagID = false;
 
         if (!rolesIDs) return i.reply({ content: `> 🛑 **Neznámá hodnost... (\`${rank}\`)**`, ephemeral: true });
-        rolesIDs.push("1510304641181814909"); //LSPD role
-
         await i.deferReply({ ephemeral: !visible });
 
         const workerEmbed = new EmbedBuilder()
@@ -116,7 +114,7 @@ export default async function run(bot, i) {
 
         try { await member.setNickname(`[${radio}] ${name}`); } catch { gotNick = false; }
         try { await member.roles.add(rolesIDs); } catch { gotRole = false; }
-        if (i.guild.id === "1510304641135673384" && rank === "Trooper Trainee")
+        if (i.guild.id === "1561354022705700884" && rank === "Trooper Trainee")
             try { await member.roles.remove(["1302389194836148226"]); } catch { gotRole = false; } //Akademik
 
         const slozkaEmbed = new EmbedBuilder()

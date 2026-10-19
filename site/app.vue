@@ -25,7 +25,7 @@
 			</div>
 			<div class="rightMenu">
 				<li class="LSPD">
-					<span class="disabled">LSPD</span>
+					<RouterLink to="/lspd">LSPD</RouterLink>
 				</li>
 				<li class="LSSD">
 					<RouterLink to="/lssd">LSSD</RouterLink>

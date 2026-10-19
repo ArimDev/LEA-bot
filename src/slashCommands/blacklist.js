@@ -51,8 +51,8 @@ export default async function run(bot, i) {
     const admin = await i.member;
     if (admin.id === bot.LEA.o) passed = true; //PetyXbron / b1ngo
     if (bot.LEA.g.LSPD.includes(i.guild.id) && !passed) {
-        if (admin.roles.cache.has("1510304641181814907")) passed = true; //Government
-        if (admin.roles.cache.has("1510304641194266860")) passed = true; //Leadership
+        if (admin.roles.cache.has("1561354022781325392")) passed = true; //Government
+        if (admin.roles.cache.has("1561354022986842176")) passed = true; //Leadership
     } else if (bot.LEA.g.LSSD.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
     } else if (bot.LEA.g.SAHP.includes(i.guild.id) && !passed) {
@@ -352,7 +352,7 @@ export default async function run(bot, i) {
         let passed = false;
         if (admin.id === bot.LEA.o) passed = true; //PetyXbron / b1ngo
         else if (bot.LEA.g.LSPD.includes(i.guild.id)) {
-            if (admin.roles.cache.has("1510304641194266860") && !admin.roles.cache.has("1510304641194266862")) passed = true; //Captain+
+            if (admin.roles.cache.has("1561354022986842176") && !admin.roles.cache.has("1510304641194266862")) passed = true; //Captain+
         }
 
         if (!passed)

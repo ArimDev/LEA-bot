@@ -25,20 +25,20 @@ export default async function run(bot, i) {
 
     let content, oldRolesIDs, rolesIDs, tagID, gotNick = true, gotRole = true, newRank = i.fields.getTextInputValue("rank"),
         oldGrade, newGrade, start = null;
-    if (i.guild.id === "1510304641135673384") { //LSPD
-        if (newRank === "Chief of Police") rolesIDs = ["1510304641202782381", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 15;
-        else if (newRank === "Assistant Chief of Police") rolesIDs = ["1510304641202782380", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 14;
-        else if (newRank === "Deputy Chief of Police") rolesIDs = ["1510304641194266866", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 13;
-        else if (newRank === "Commander") rolesIDs = ["1510304641194266865", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 12;
-        else if (newRank === "Captain") rolesIDs = ["1510304641194266863", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 11;
-        else if (newRank === "Lieutenant") rolesIDs = ["1510304641194266862", "1510304641194266860"], tagID = "1394017573586341898", newGrade = 10;
-        else if (newRank === "Sergeant II") rolesIDs = ["1535022074681360477", "1510304641194266857"], tagID = "1394017606662619297", newGrade = 8;
-        else if (newRank === "Sergeant") rolesIDs = ["1510304641194266858", "1510304641194266857"], tagID = "1394017606662619297", newGrade = 6;
-        else if (newRank === "Police Officer III+I") rolesIDs = ["1517180950793158859"], tagID = "1394017661620584578", newGrade = 4;
-        else if (newRank === "Police Officer III") rolesIDs = ["1510304641181814914"], tagID = "1394017679207170059", newGrade = 3;
-        else if (newRank === "Police Officer II") rolesIDs = ["1510304641181814913"], tagID = "1394017698236862466", newGrade = 2;
-        else if (newRank === "Police Officer I") rolesIDs = ["1510304641181814912"], tagID = "1394017709552832612", newGrade = 1;
-        else if (newRank === "Cadet") rolesIDs = ["1510304641181814910"], tagID = "1394017721641074810", newGrade = 0;
+    if (i.guild.id === "1561354022705700884") { //LSPD
+        if (newRank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176"], tagID = false, newGrade = 15;
+        else if (newRank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176"], tagID = false, newGrade = 14;
+        else if (newRank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176"], tagID = false, newGrade = 13;
+        else if (newRank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176"], tagID = false, newGrade = 12;
+        else if (newRank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176"], tagID = false, newGrade = 11;
+        else if (newRank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176"], tagID = false, newGrade = 10;
+        else if (newRank === "Sergeant II") rolesIDs = ["1561463791709847653", "1561354022986842174"], tagID = false, newGrade = 8;
+        else if (newRank === "Sergeant") rolesIDs = ["1561354022986842175", "1561354022986842174"], tagID = false, newGrade = 6;
+        else if (newRank === "Police Officer III+1") rolesIDs = ["1561354022911475862"], tagID = false, newGrade = 4;
+        else if (newRank === "Police Officer III") rolesIDs = ["1561354022911475861"], tagID = false, newGrade = 3;
+        else if (newRank === "Police Officer II") rolesIDs = ["1561354022911475860"], tagID = false, newGrade = 2;
+        else if (newRank === "Police Officer I") rolesIDs = ["1561354022911475859"], tagID = false, newGrade = 1;
+        else if (newRank === "Cadet") rolesIDs = ["1561354022911475858"], tagID = false, newGrade = 0;
         else rolesIDs = false, tagID = false;
 
         if (!rolesIDs) return i.reply({ content: `> 🛑 **Neznámá hodnost... (\`${newRank}\`)**`, ephemeral: true });
@@ -49,19 +49,19 @@ export default async function run(bot, i) {
         try { folderCh = await i.guild.channels.fetch(content.folder); } catch { }
         if (!folderCh) return i.reply({ content: "> 🛑 **Nebyla nalezena složka <@" + i.fields.getTextInputValue("id") + ">!**", ephemeral: true });
 
-        if (content.rank === "Chief of Police") oldRolesIDs = ["1510304641202782381", "1510304641194266860"], oldGrade = 15;
-        else if (content.rank === "Assistant Chief of Police") oldRolesIDs = ["1510304641202782380", "1510304641194266860"], oldGrade = 14;
-        else if (content.rank === "Deputy Chief of Police") oldRolesIDs = ["1510304641194266866", "1510304641194266860"], oldGrade = 13;
-        else if (content.rank === "Commander") oldRolesIDs = ["1510304641194266865", "1510304641194266860"], oldGrade = 12;
-        else if (content.rank === "Captain") oldRolesIDs = ["1510304641194266863", "1510304641194266860"], oldGrade = 11;
-        else if (content.rank === "Lieutenant") oldRolesIDs = ["1510304641194266862", "1510304641194266860"], oldGrade = 10;
-        else if (content.rank === "Sergeant II") oldRolesIDs = ["1535022074681360477", "1510304641194266857"], oldGrade = 8;
-        else if (content.rank === "Sergeant") oldRolesIDs = ["1510304641194266858", "1510304641194266857"], oldGrade = 6;
-        else if (content.rank === "Police Officer III+I") oldRolesIDs = ["1517180950793158859"], oldGrade = 4;
-        else if (content.rank === "Police Officer III") oldRolesIDs = ["1510304641181814914"], oldGrade = 3;
-        else if (content.rank === "Police Officer II") oldRolesIDs = ["1510304641181814913"], oldGrade = 2;
-        else if (content.rank === "Police Officer I") oldRolesIDs = ["1510304641181814912"], oldGrade = 1;
-        else if (content.rank === "Cadet") oldRolesIDs = ["1510304641181814910"], oldGrade = 0;
+        if (content.rank === "Chief of Police") oldRolesIDs = ["1561354023032987742", "1561354022986842176"], oldGrade = 15;
+        else if (content.rank === "Assistant Chief of Police") oldRolesIDs = ["1561354023032987740", "1561354022986842176"], oldGrade = 14;
+        else if (content.rank === "Deputy Chief of Police") oldRolesIDs = ["1561354023032987739", "1561354022986842176"], oldGrade = 13;
+        else if (content.rank === "Commander of Police") oldRolesIDs = ["1561354023032987738", "1561354022986842176"], oldGrade = 12;
+        else if (content.rank === "Captain") oldRolesIDs = ["1561354022986842179", "1561354022986842176"], oldGrade = 11;
+        else if (content.rank === "Lieutenant") oldRolesIDs = ["1561354022986842178", "1561354022986842176"], oldGrade = 10;
+        else if (content.rank === "Sergeant II") oldRolesIDs = ["1561463791709847653", "1561354022986842174"], oldGrade = 8;
+        else if (content.rank === "Sergeant") oldRolesIDs = ["1561354022986842175", "1561354022986842174"], oldGrade = 6;
+        else if (content.rank === "Police Officer III+1") oldRolesIDs = ["1561354022911475862"], oldGrade = 4;
+        else if (content.rank === "Police Officer III") oldRolesIDs = ["1561354022911475861"], oldGrade = 3;
+        else if (content.rank === "Police Officer II") oldRolesIDs = ["1561354022911475860"], oldGrade = 2;
+        else if (content.rank === "Police Officer I") oldRolesIDs = ["1561354022911475859"], oldGrade = 1;
+        else if (content.rank === "Cadet") oldRolesIDs = ["1561354022911475858"], oldGrade = 0;
     } else if (bot.LEA.g.LSSD.includes(i.guild.id)) { //LSSD
         if (newRank === "Sheriff") rolesIDs = ["1557478893290655812", "1557478893248843923", "1557478893290655806"], newGrade = 14;
         else if (newRank === "Undersheriff") rolesIDs = ["1557478893290655810", "1557478893248843923", "1557478893290655806"], newGrade = 13;
@@ -389,7 +389,7 @@ export default async function run(bot, i) {
                 + `\n> **Jméno:** \`${content.name}\``
                 + `\n> **Hodnost:** \`${oldContent.rank}\` -> \`${content.rank}\``
                 + `\n> **Volačka:** \`${oldContent.radio}\` -> \`${content.radio}\``
-                + (!SAND ? `\n> *Odznak:** \`${oldContent.badge}\` -> \`${content.badge}\`` : ""),
+                + (!SAND ? `\n> **Odznak:** \`${oldContent.badge}\` -> \`${content.badge}\`` : ""),
             color: newGrade >= oldGrade ? "#0033ff" : "#ff9500"
         }
     );
