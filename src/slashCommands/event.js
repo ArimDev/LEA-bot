@@ -34,11 +34,10 @@ export default async function run(bot, i) {
     const sub = i.options._subcommand;
     const user = i.options.getUser("účastník");
 
-    if (!bot.LEA.g.LSPD.includes(i.guild.id))
-        return i.reply({
-            content: "> 🛑 **Příkazy /event nejsou aktuálně dostupné pro " + i.guild.name + ".**",
-            ephemeral: true
-        });
+    return i.reply({
+        content: "> 🛑 **Příkazy `/event` nejsou aktuálně dostupné pro " + i.guild.name + ".**",
+        ephemeral: true
+    });
 
     let passed = false;
     i.guild.fetch();

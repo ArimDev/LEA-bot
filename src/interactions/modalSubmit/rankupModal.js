@@ -26,12 +26,12 @@ export default async function run(bot, i) {
     let content, oldRolesIDs, rolesIDs, tagID, gotNick = true, gotRole = true, newRank = i.fields.getTextInputValue("rank"),
         oldGrade, newGrade, start = null;
     if (i.guild.id === "1561354022705700884") { //LSPD
-        if (newRank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176"], tagID = false, newGrade = 15;
-        else if (newRank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176"], tagID = false, newGrade = 14;
-        else if (newRank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176"], tagID = false, newGrade = 13;
-        else if (newRank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176"], tagID = false, newGrade = 12;
-        else if (newRank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176"], tagID = false, newGrade = 11;
-        else if (newRank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176"], tagID = false, newGrade = 10;
+        if (newRank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176", "1561354022986842182"], tagID = false, newGrade = 15;
+        else if (newRank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176", "1561354022986842182"], tagID = false, newGrade = 14;
+        else if (newRank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176", "1561354022986842182"], tagID = false, newGrade = 13;
+        else if (newRank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176", "1561354022986842182"], tagID = false, newGrade = 12;
+        else if (newRank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176", "1561354022986842177"], tagID = false, newGrade = 11;
+        else if (newRank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176", "1561354022986842177"], tagID = false, newGrade = 10;
         else if (newRank === "Sergeant II") rolesIDs = ["1561463791709847653", "1561354022986842174"], tagID = false, newGrade = 8;
         else if (newRank === "Sergeant") rolesIDs = ["1561354022986842175", "1561354022986842174"], tagID = false, newGrade = 6;
         else if (newRank === "Police Officer III+1") rolesIDs = ["1561354022911475862"], tagID = false, newGrade = 4;
@@ -49,12 +49,12 @@ export default async function run(bot, i) {
         try { folderCh = await i.guild.channels.fetch(content.folder); } catch { }
         if (!folderCh) return i.reply({ content: "> 🛑 **Nebyla nalezena složka <@" + i.fields.getTextInputValue("id") + ">!**", ephemeral: true });
 
-        if (content.rank === "Chief of Police") oldRolesIDs = ["1561354023032987742", "1561354022986842176"], oldGrade = 15;
-        else if (content.rank === "Assistant Chief of Police") oldRolesIDs = ["1561354023032987740", "1561354022986842176"], oldGrade = 14;
-        else if (content.rank === "Deputy Chief of Police") oldRolesIDs = ["1561354023032987739", "1561354022986842176"], oldGrade = 13;
-        else if (content.rank === "Commander of Police") oldRolesIDs = ["1561354023032987738", "1561354022986842176"], oldGrade = 12;
-        else if (content.rank === "Captain") oldRolesIDs = ["1561354022986842179", "1561354022986842176"], oldGrade = 11;
-        else if (content.rank === "Lieutenant") oldRolesIDs = ["1561354022986842178", "1561354022986842176"], oldGrade = 10;
+        if (content.rank === "Chief of Police") oldRolesIDs = ["1561354023032987742", "1561354022986842176", "1561354022986842182"], oldGrade = 15;
+        else if (content.rank === "Assistant Chief of Police") oldRolesIDs = ["1561354023032987740", "1561354022986842176", "1561354022986842182"], oldGrade = 14;
+        else if (content.rank === "Deputy Chief of Police") oldRolesIDs = ["1561354023032987739", "1561354022986842176", "1561354022986842182"], oldGrade = 13;
+        else if (content.rank === "Commander of Police") oldRolesIDs = ["1561354023032987738", "1561354022986842176", "1561354022986842182"], oldGrade = 12;
+        else if (content.rank === "Captain") oldRolesIDs = ["1561354022986842179", "1561354022986842176", "1561354022986842177"], oldGrade = 11;
+        else if (content.rank === "Lieutenant") oldRolesIDs = ["1561354022986842178", "1561354022986842176", "1561354022986842177"], oldGrade = 10;
         else if (content.rank === "Sergeant II") oldRolesIDs = ["1561463791709847653", "1561354022986842174"], oldGrade = 8;
         else if (content.rank === "Sergeant") oldRolesIDs = ["1561354022986842175", "1561354022986842174"], oldGrade = 6;
         else if (content.rank === "Police Officer III+1") oldRolesIDs = ["1561354022911475862"], oldGrade = 4;
@@ -63,13 +63,13 @@ export default async function run(bot, i) {
         else if (content.rank === "Police Officer I") oldRolesIDs = ["1561354022911475859"], oldGrade = 1;
         else if (content.rank === "Cadet") oldRolesIDs = ["1561354022911475858"], oldGrade = 0;
     } else if (bot.LEA.g.LSSD.includes(i.guild.id)) { //LSSD
-        if (newRank === "Sheriff") rolesIDs = ["1557478893290655812", "1557478893248843923", "1557478893290655806"], newGrade = 14;
-        else if (newRank === "Undersheriff") rolesIDs = ["1557478893290655810", "1557478893248843923", "1557478893290655806"], newGrade = 13;
-        else if (newRank === "Assistant Sheriff") rolesIDs = ["1557478893290655809", "1557478893248843923", "1557478893290655806"], newGrade = 12;
-        else if (newRank === "Division Chief") rolesIDs = ["1557478893290655808", "1557478893248843923", "1557478893290655806"], newGrade = 11;
-        else if (newRank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893248843923", "1557478893290655806"], newGrade = 10;
-        else if (newRank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843923", "1557478893248843924"], newGrade = 9;
-        else if (newRank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843923", "1557478893248843924"], newGrade = 8;
+        if (newRank === "Sheriff") rolesIDs = ["1557478893290655812", "1557478893290655806", "1557478893248843923"], newGrade = 14;
+        else if (newRank === "Undersheriff") rolesIDs = ["1557478893290655810", "1557478893290655806", "1557478893248843923"], newGrade = 13;
+        else if (newRank === "Assistant Sheriff") rolesIDs = ["1557478893290655809", "1557478893290655806", "1557478893248843923"], newGrade = 12;
+        else if (newRank === "Division Chief") rolesIDs = ["1557478893290655808", "1557478893290655806", "1557478893248843923"], newGrade = 11;
+        else if (newRank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], newGrade = 10;
+        else if (newRank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], newGrade = 9;
+        else if (newRank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], newGrade = 8;
         else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], newGrade = 7;
         else if (newRank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"], newGrade = 6;
         else if (newRank === "Deputy III+1") rolesIDs = ["1557478893248843919"], newGrade = 5;
@@ -87,13 +87,13 @@ export default async function run(bot, i) {
         try { folderCh = await i.guild.channels.fetch(content.folder); } catch { }
         if (!folderCh) return i.reply({ content: "> 🛑 **Nebyla nalezena složka <@" + i.fields.getTextInputValue("id") + ">!**", ephemeral: true });
 
-        if (content.rank === "Sheriff") oldRolesIDs = ["1557478893290655812", "1557478893248843923", "1557478893290655806"], oldGrade = 14;
-        else if (content.rank === "Undersheriff") oldRolesIDs = ["1557478893290655810", "1557478893248843923", "1557478893290655806"], oldGrade = 13;
-        else if (content.rank === "Assistant Sheriff") oldRolesIDs = ["1557478893290655809", "1557478893248843923", "1557478893290655806"], oldGrade = 12;
-        else if (content.rank === "Division Chief") oldRolesIDs = ["1557478893290655808", "1557478893248843923", "1557478893290655806"], oldGrade = 11;
-        else if (content.rank === "Area Commander") oldRolesIDs = ["1557478893290655807", "1557478893248843923", "1557478893290655806"], oldGrade = 10;
-        else if (content.rank === "Captain") oldRolesIDs = ["1557478893248843926", "1557478893248843923", "1557478893248843924"], oldGrade = 9;
-        else if (content.rank === "Lieutenant") oldRolesIDs = ["1557478893248843925", "1557478893248843923", "1557478893248843924"], oldGrade = 8;
+        if (content.rank === "Sheriff") oldRolesIDs = ["1557478893290655812", "1557478893290655806", "1557478893248843923"], oldGrade = 14;
+        else if (content.rank === "Undersheriff") oldRolesIDs = ["1557478893290655810", "1557478893290655806", "1557478893248843923"], oldGrade = 13;
+        else if (content.rank === "Assistant Sheriff") oldRolesIDs = ["1557478893290655809", "1557478893290655806", "1557478893248843923"], oldGrade = 12;
+        else if (content.rank === "Division Chief") oldRolesIDs = ["1557478893290655808", "1557478893290655806", "1557478893248843923"], oldGrade = 11;
+        else if (content.rank === "Area Commander") oldRolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], oldGrade = 10;
+        else if (content.rank === "Captain") oldRolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], oldGrade = 9;
+        else if (content.rank === "Lieutenant") oldRolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], oldGrade = 8;
         else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"], oldGrade = 7;
         else if (content.rank === "Sergeant") oldRolesIDs = ["1557478893248843921", "1557478893248843920"], oldGrade = 6;
         else if (content.rank === "Deputy III+1") oldRolesIDs = ["1557478893248843919"], oldGrade = 5;

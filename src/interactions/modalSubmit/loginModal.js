@@ -59,12 +59,12 @@ export default async function run(bot, i) {
         folders = await i.guild.channels.fetch("1561809048670703727");
 
         let rolesIDs, tagID;
-        if (rank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176"], tagID = false;
-        else if (rank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176"], tagID = false;
-        else if (rank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176"], tagID = false;
-        else if (rank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176"], tagID = false;
-        else if (rank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176"], tagID = false;
-        else if (rank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176"], tagID = false;
+        if (rank === "Chief of Police") rolesIDs = ["1561354023032987742", "1561354022986842176", "1561354022986842182"], tagID = false;
+        else if (rank === "Assistant Chief of Police") rolesIDs = ["1561354023032987740", "1561354022986842176", "1561354022986842182"], tagID = false;
+        else if (rank === "Deputy Chief of Police") rolesIDs = ["1561354023032987739", "1561354022986842176", "1561354022986842182"], tagID = false;
+        else if (rank === "Commander of Police") rolesIDs = ["1561354023032987738", "1561354022986842176", "1561354022986842182"], tagID = false;
+        else if (rank === "Captain") rolesIDs = ["1561354022986842179", "1561354022986842176", "1561354022986842177"], tagID = false;
+        else if (rank === "Lieutenant") rolesIDs = ["1561354022986842178", "1561354022986842176", "1561354022986842177"], tagID = false;
         else if (rank === "Sergeant II") rolesIDs = ["1561463791709847653", "1561354022986842174"], tagID = false;
         else if (rank === "Sergeant") rolesIDs = ["1561354022986842175", "1561354022986842174"], tagID = false;
         else if (rank === "Police Officer III+1") rolesIDs = ["1561354022911475862"], tagID = false;
@@ -75,6 +75,8 @@ export default async function run(bot, i) {
         else rolesIDs = false, tagID = false;
 
         if (!rolesIDs) return i.reply({ content: `> 🛑 **Neznámá hodnost... (\`${rank}\`)**`, ephemeral: true });
+        rolesIDs.push("1561354022781325393"); //LSPD role
+
         await i.deferReply({ ephemeral: !visible });
 
         const workerEmbed = new EmbedBuilder()
@@ -134,22 +136,28 @@ export default async function run(bot, i) {
         folders = await i.guild.channels.fetch("1559284426276348077");
 
         let rolesIDs, tagID;
-        if (rank === "Sheriff") rolesIDs = ["1391525286021169185"], tagID = "1417958911549505579";
-        else if (rank === "Undersheriff") rolesIDs = ["1391525287421804624"], tagID = "1417958911549505579";
-        else if (rank === "Assistant Sheriff") rolesIDs = ["1391525289045266472"], tagID = "1417958911549505579";
-        else if (rank === "Division Chief") rolesIDs = ["1391525291620307044"], tagID = "1417958911549505579";
-        else if (rank === "Area Commander") rolesIDs = ["1391525292828524685"], tagID = "1417958911549505579";
-        else if (rank === "Captain") rolesIDs = ["1391525295432929341"], tagID = "1417958911549505579";
-        else if (rank === "Lieutenant") rolesIDs = ["1391525296385163334"], tagID = "1417958911549505579";
-        else if (rank === "Sergeant") rolesIDs = ["1391525302638874794", "1391525303733452860"], tagID = "1417958995670470707";
-        else if (rank === "Deputy III") rolesIDs = ["1391525305134354634"], tagID = "1417959092764541039";
-        else if (rank === "Deputy II") rolesIDs = ["1391525306505887956"], tagID = "1417959251208573039";
-        else if (rank === "Deputy I") rolesIDs = ["1391525307550404799"], tagID = "1417959324763951325";
-        else if (rank === "Deputy Trainee") rolesIDs = ["1391525308628205662"], tagID = "1417959411946754069";
+        if (rank === "Sheriff") rolesIDs = ["1557478893290655812", "1557478893290655806", "1557478893248843923"], tagID = false;
+        else if (rank === "Undersheriff") rolesIDs = ["1557478893290655810", "1557478893290655806", "1557478893248843923"], tagID = false;
+        else if (rank === "Assistant Sheriff") rolesIDs = ["1557478893290655809", "1557478893290655806", "1557478893248843923"], tagID = false;
+        else if (rank === "Division Chief") rolesIDs = ["1557478893290655808", "1557478893290655806", "1557478893248843923"], tagID = false;
+        else if (rank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], tagID = false;
+        else if (rank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], tagID = false;
+        else if (rank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], tagID = false;
+        else if (rank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], tagID = false;
+        else if (rank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"], tagID = false;
+        else if (rank === "Deputy III+1") rolesIDs = ["1557478893248843919"], tagID = false;
+        else if (rank === "Deputy III") rolesIDs = ["1557478893248843918"], tagID = false;
+        else if (rank === "Deputy II") rolesIDs = ["1557478893248843917"], tagID = false;
+        else if (rank === "Deputy I") rolesIDs = ["1557478893202440272"], tagID = false;
+        else if (rank === "Deputy Trainee") rolesIDs = ["1557478893202440271"], tagID = false;
         else rolesIDs = false, tagID = false;
 
         if (!rolesIDs) return i.reply({ content: `> 🛑 **Neznámá hodnost... (\`${rank}\`)**`, ephemeral: true });
-        rolesIDs.push("1391525310264119427"); //LSSD role
+        rolesIDs.push("1557478893202440270"); //LSSD role
+        rolesIDs.push("1562112624144027808"); //Others role
+        rolesIDs.push("1557478893177405599"); //Divize role
+        rolesIDs.push("1562112212502577272"); //Certifications role
+        rolesIDs.push("1562124505764200500"); //Hodnost role
 
         await i.deferReply({ ephemeral: !visible });
 

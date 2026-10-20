@@ -54,14 +54,14 @@ export default async function run(bot, i) {
         if (admin.roles.cache.has("1561354022781325392")) passed = true; //Government
         if (admin.roles.cache.has("1561354022986842176")) passed = true; //Leadership
     } else if (bot.LEA.g.LSSD.includes(i.guild.id) && !passed) {
-        if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
+        if (admin.roles.cache.has("1557478893202440266")) passed = true; //Government
+        if (admin.roles.cache.has("1557478893248843923")) passed = true; //Leadership
     } else if (bot.LEA.g.SAHP.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
     } else if (bot.LEA.g.SAND.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
     } else if (bot.LEA.g.SASP.includes(i.guild.id) && !passed) {
-        if (admin.roles.cache.has("1557478893202440266")) passed = true; //Government
-        if (admin.roles.cache.has("1557478893248843923")) passed = true; //Leadership
+        if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
     }
 
     if (!passed) return i.reply({ content: "> 🛑 **K tomuhle má přístup jen admin.**", ephemeral: true });
@@ -212,11 +212,11 @@ export default async function run(bot, i) {
         let passed = false;
         if (admin.id === bot.LEA.o) passed = true; //PetyXbron / b1ngo
         else if (bot.LEA.g.LSSD.includes(i.guild.id)) {
-            if (admin.roles.cache.has("1391525294321696879")) passed = true; //Executive Staff
+            if (admin.roles.cache.has("1557478893290655806")) passed = true; //Executive Staff
         } else if (bot.LEA.g.LSPD.includes(i.guild.id)) {
-            if (admin.roles.cache.has("1310392880095039498")) passed = true; //High Command Staff
+            if (admin.roles.cache.has("1561354022986842182")) passed = true; //High Command Staff
         } else if (bot.LEA.g.SASP.includes(i.guild.id)) {
-            if (admin.roles.cache.has("1557478893248843923")) passed = true; //Leadership
+            if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true; //Leadership
         }
 
         if (!passed)
@@ -351,12 +351,9 @@ export default async function run(bot, i) {
     if (sub === "remove") {
         let passed = false;
         if (admin.id === bot.LEA.o) passed = true; //PetyXbron / b1ngo
-        else if (bot.LEA.g.LSPD.includes(i.guild.id)) {
-            if (admin.roles.cache.has("1561354022986842176") && !admin.roles.cache.has("1510304641194266862")) passed = true; //Captain+
-        }
 
         if (!passed)
-            return i.reply({ content: "> 🛑 **Nemáš právo mazat blacklist záznamy!**", ephemeral: true });
+            return i.reply({ content: `> 🛑 **Kvůli bezpečnosti může mazat blacklist záznamy pouze <@${bot.LEA.o}>!**`, ephemeral: true });
 
         const blacklist = JSON.parse(fs.readFileSync(path.resolve("./db/blacklist.json"), "utf-8"));
         const blID = i.options.getInteger("id");

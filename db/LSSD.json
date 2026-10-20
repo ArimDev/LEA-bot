@@ -4,7 +4,7 @@
         "slots": 1,
         "firstBadge": 2001,
         "firstCallsign": "County-1",
-        "title": "HIGH COMMAND STAFF",
+        "title": "EXECUTIVE STAFF",
         "roles": ["1557478893290655812", "1557478893248843923", "1557478893290655806"],
         "tag": false
     },
@@ -91,7 +91,7 @@
     },
     {
         "rank": "Deputy III",
-        "slots": 20,
+        "slots": 15,
         "firstBadge": 2113,
         "firstCallsign": "Sam-13",
         "title": "Deputy III",
