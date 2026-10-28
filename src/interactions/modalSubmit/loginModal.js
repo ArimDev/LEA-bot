@@ -143,11 +143,11 @@ export default async function run(bot, i) {
         else if (rank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], tagID = false;
         else if (rank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], tagID = false;
         else if (rank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], tagID = false;
-        else if (rank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], tagID = false;
+        //else if (rank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], tagID = false;
         else if (rank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"], tagID = false;
-        else if (rank === "Deputy III+1") rolesIDs = ["1557478893248843919"], tagID = false;
-        else if (rank === "Deputy III") rolesIDs = ["1557478893248843918"], tagID = false;
-        else if (rank === "Deputy II") rolesIDs = ["1557478893248843917"], tagID = false;
+        else if (rank === "Deputy Master FTO") rolesIDs = ["1557478893248843919"], tagID = false;
+        else if (rank === "Deputy Bonus II") rolesIDs = ["1557478893248843918"], tagID = false;
+        else if (rank === "Deputy Bonus I") rolesIDs = ["1557478893248843917"], tagID = false;
         else if (rank === "Deputy I") rolesIDs = ["1557478893202440272"], tagID = false;
         else if (rank === "Deputy Trainee") rolesIDs = ["1557478893202440271"], tagID = false;
         else rolesIDs = false, tagID = false;

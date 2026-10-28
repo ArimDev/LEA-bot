@@ -63,47 +63,38 @@
         "tag": false
     },
     {
-        "rank": "Master Sergeant",
-        "slots": 3,
+        "rank": "Sergeant",
+        "slots": 9,
         "firstBadge": 2013,
         "firstCallsign": "Mike-1",
         "title": "SUPERVISOR STAFF",
-        "roles": ["1557478893248843922", "1557478893248843920"],
-        "tag": false
-    },
-    {
-        "rank": "Sergeant",
-        "slots": 6,
-        "firstBadge": 2016,
-        "firstCallsign": "Mike-4",
-        "title": " ",
         "roles": ["1557478893248843921", "1557478893248843920"],
         "tag": false
     },
     {
-        "rank": "Deputy III+1",
+        "rank": "Deputy Master FTO",
         "slots": 12,
         "firstBadge": 2101,
         "firstCallsign": "Sam-1",
-        "title": "Deputy III+1",
+        "title": "Deputy Master FTO",
         "roles": ["1557478893248843919"],
         "tag": false
     },
     {
-        "rank": "Deputy III",
+        "rank": "Deputy Bonus II",
         "slots": 15,
         "firstBadge": 2113,
         "firstCallsign": "Sam-13",
-        "title": "Deputy III",
+        "title": "Deputy Bonus II",
         "roles": ["1557478893248843918"],
         "tag": false
     },
     {
-        "rank": "Deputy II",
+        "rank": "Deputy Bonus I",
         "slots": 25,
         "firstBadge": 2133,
         "firstCallsign": "Sam-28",
-        "title": "Deputy II",
+        "title": "Deputy Bonus I",
         "roles": ["1557478893248843917"],
         "tag": false
     },

@@ -70,11 +70,11 @@ export default async function run(bot, i) {
         else if (newRank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], newGrade = 10;
         else if (newRank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], newGrade = 9;
         else if (newRank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], newGrade = 8;
-        else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], newGrade = 7;
+        //else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"], newGrade = 7;
         else if (newRank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"], newGrade = 6;
-        else if (newRank === "Deputy III+1") rolesIDs = ["1557478893248843919"], newGrade = 5;
-        else if (newRank === "Deputy III") rolesIDs = ["1557478893248843918"], newGrade = 4;
-        else if (newRank === "Deputy II") rolesIDs = ["1557478893248843917"], newGrade = 3;
+        else if (newRank === "Deputy Master FTO") rolesIDs = ["1557478893248843919"], newGrade = 5;
+        else if (newRank === "Deputy Bonus II") rolesIDs = ["1557478893248843918"], newGrade = 4;
+        else if (newRank === "Deputy Bonus I") rolesIDs = ["1557478893248843917"], newGrade = 3;
         else if (newRank === "Deputy I") rolesIDs = ["1557478893202440272"], newGrade = 2;
         else if (newRank === "Deputy Trainee") rolesIDs = ["1557478893202440271"], newGrade = 1;
         else rolesIDs = false, tagID = false;
@@ -94,11 +94,11 @@ export default async function run(bot, i) {
         else if (content.rank === "Area Commander") oldRolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"], oldGrade = 10;
         else if (content.rank === "Captain") oldRolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"], oldGrade = 9;
         else if (content.rank === "Lieutenant") oldRolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"], oldGrade = 8;
-        else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"], oldGrade = 7;
+        //else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"], oldGrade = 7;
         else if (content.rank === "Sergeant") oldRolesIDs = ["1557478893248843921", "1557478893248843920"], oldGrade = 6;
-        else if (content.rank === "Deputy III+1") oldRolesIDs = ["1557478893248843919"], oldGrade = 5;
-        else if (content.rank === "Deputy III") oldRolesIDs = ["1557478893248843918"], oldGrade = 4;
-        else if (content.rank === "Deputy II") oldRolesIDs = ["1557478893248843917"], oldGrade = 3;
+        else if (content.rank === "Deputy Master FTO") oldRolesIDs = ["1557478893248843919"], oldGrade = 5;
+        else if (content.rank === "Deputy Bonus II") oldRolesIDs = ["1557478893248843918"], oldGrade = 4;
+        else if (content.rank === "Deputy Bonus I") oldRolesIDs = ["1557478893248843917"], oldGrade = 3;
         else if (content.rank === "Deputy I") oldRolesIDs = ["1557478893202440272"], oldGrade = 2;
         else if (content.rank === "Deputy Trainee") oldRolesIDs = ["1557478893202440271"], oldGrade = 1;
     } else if (i.guild.id === "xxx" /* MISSING ID */) { //SAHP

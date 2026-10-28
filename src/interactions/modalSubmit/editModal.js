@@ -79,11 +79,11 @@ export default async function run(bot, i) {
             else if (newRank === "Area Commander") rolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"];
             else if (newRank === "Captain") rolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"];
             else if (newRank === "Lieutenant") rolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"];
-            else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"];
+            //else if (newRank === "Master Sergeant") rolesIDs = ["1557478893248843922", "1557478893248843920"];
             else if (newRank === "Sergeant") rolesIDs = ["1557478893248843921", "1557478893248843920"];
-            else if (newRank === "Deputy III+1") rolesIDs = ["1557478893248843919"];
-            else if (newRank === "Deputy III") rolesIDs = ["1557478893248843918"];
-            else if (newRank === "Deputy II") rolesIDs = ["1557478893248843917"];
+            else if (newRank === "Deputy Master FTO") rolesIDs = ["1557478893248843919"];
+            else if (newRank === "Deputy Bonus II") rolesIDs = ["1557478893248843918"];
+            else if (newRank === "Deputy Bonus I") rolesIDs = ["1557478893248843917"];
             else if (newRank === "Deputy I") rolesIDs = ["1557478893202440272"];
             else if (newRank === "Deputy Trainee") rolesIDs = ["1557478893202440271"];
             else rolesIDs = false, tagID = false;
@@ -96,11 +96,11 @@ export default async function run(bot, i) {
             else if (content.rank === "Area Commander") oldRolesIDs = ["1557478893290655807", "1557478893290655806", "1557478893248843923"];
             else if (content.rank === "Captain") oldRolesIDs = ["1557478893248843926", "1557478893248843924", "1557478893248843923"];
             else if (content.rank === "Lieutenant") oldRolesIDs = ["1557478893248843925", "1557478893248843924", "1557478893248843923"];
-            else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"];
+            //else if (content.rank === "Master Sergeant") oldRolesIDs = ["1557478893248843922", "1557478893248843920"];
             else if (content.rank === "Sergeant") oldRolesIDs = ["1557478893248843921", "1557478893248843920"];
-            else if (content.rank === "Deputy III+1") oldRolesIDs = ["1557478893248843919"];
-            else if (content.rank === "Deputy III") oldRolesIDs = ["1557478893248843918"];
-            else if (content.rank === "Deputy II") oldRolesIDs = ["1557478893248843917"];
+            else if (content.rank === "Deputy Master FTO") oldRolesIDs = ["1557478893248843919"];
+            else if (content.rank === "Deputy Bonus II") oldRolesIDs = ["1557478893248843918"];
+            else if (content.rank === "Deputy Bonus I") oldRolesIDs = ["1557478893248843917"];
             else if (content.rank === "Deputy I") oldRolesIDs = ["1557478893202440272"];
             else if (content.rank === "Deputy Trainee") oldRolesIDs = ["1557478893202440271"];
         }

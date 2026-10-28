@@ -72,11 +72,11 @@ export default async function run(bot, i) {
             else if (rank === "Area Commander") roleID = "1557478893290655807", tagID = false;
             else if (rank === "Captain") roleID = "1557478893248843926", tagID = false;
             else if (rank === "Lieutenant") roleID = "1557478893248843925", tagID = false;
-            else if (rank === "Master Sergeant") roleID = "1557478893248843922", tagID = false;
+            //else if (rank === "Master Sergeant") roleID = "1557478893248843922", tagID = false;
             else if (rank === "Sergeant") roleID = "1557478893248843921", tagID = false;
-            else if (rank === "Deputy III+1") roleID = "1557478893248843919", tagID = false;
-            else if (rank === "Deputy III") roleID = "1557478893248843918", tagID = false;
-            else if (rank === "Deputy II") roleID = "1557478893248843917", tagID = false;
+            else if (rank === "Deputy Master FTO") roleID = "1557478893248843919", tagID = false;
+            else if (rank === "Deputy Bonus II") roleID = "1557478893248843918", tagID = false;
+            else if (rank === "Deputy Bonus I") roleID = "1557478893248843917", tagID = false;
             else if (rank === "Deputy I") roleID = "1557478893202440272", tagID = false;
             else if (rank === "Deputy Trainee") roleID = "1557478893202440271", tagID = false;
             else roleID = false, tagID = false;
