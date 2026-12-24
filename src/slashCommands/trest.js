@@ -96,9 +96,11 @@ export default async function run(bot, i) {
     if (bot.LEA.g.LSPD.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("1561354022781325392")) passed = true; //Government
         if (admin.roles.cache.has("1561354022986842176")) passed = true; //Leadership
+        if (admin.roles.cache.has("1561354022986842174")) passed = true; //Supervisor
     } else if (bot.LEA.g.LSSD.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("1557478893202440266")) passed = true; //Government
         if (admin.roles.cache.has("1557478893248843923")) passed = true; //Leadership
+        if (admin.roles.cache.has("1557478893248843920")) passed = true; //Supervisor
     } else if (bot.LEA.g.SAHP.includes(i.guild.id) && !passed) {
         if (admin.roles.cache.has("xxx" /* MISSING ID */)) passed = true;
     } else if (bot.LEA.g.SAND.includes(i.guild.id) && !passed) {
