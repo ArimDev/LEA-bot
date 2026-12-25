@@ -118,6 +118,7 @@ export function getRank(rank, ranks) {
 
 export function checkPermission(member, target, guildID) {
     if (member.id === bot.LEA.o) return true;
+    if (member.permissions.has("ADMINISTRATOR")) return true;
 
     const rankLoc = getServer(guildID).ranks
     if (!rankLoc) return false;
