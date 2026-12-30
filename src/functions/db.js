@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { PermissionFlagsBits } from "discord.js";
 import { bot } from "../../index.js";
 
 export function checkDB(id) {
@@ -118,7 +119,7 @@ export function getRank(rank, ranks) {
 
 export function checkPermission(member, target, guildID) {
     if (member.id === bot.LEA.o) return true;
-    if (member.permissions.has("ADMINISTRATOR")) return true;
+    if (member.permissions.has(PermissionFlagsBits.Administrator)) return true;
 
     const rankLoc = getServer(guildID).ranks
     if (!rankLoc) return false;
